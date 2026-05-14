@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 40% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --primary: 199 89% 32%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 171 45% 92%;
+  --secondary-foreground: 186 60% 18%;
+  --muted: 214 32% 92%;
+  --muted-foreground: 215 16% 39%;
+  --accent: 29 87% 94%;
+  --accent-foreground: 25 76% 25%;
+  --destructive: 0 74% 42%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 32% 88%;
+  --input: 214 32% 88%;
+  --ring: 199 89% 42%;
+  --radius: 8px;
+}
+
+.dark {
+  --background: 204 38% 8%;
+  --foreground: 200 24% 92%;
+  --card: 202 32% 12%;
+  --card-foreground: 200 24% 92%;
+  --primary: 190 78% 46%;
+  --primary-foreground: 202 40% 8%;
+  --secondary: 174 29% 18%;
+  --secondary-foreground: 173 48% 86%;
+  --muted: 202 24% 17%;
+  --muted-foreground: 203 16% 68%;
+  --accent: 33 43% 20%;
+  --accent-foreground: 33 78% 86%;
+  --destructive: 0 67% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 202 24% 22%;
+  --input: 202 24% 22%;
+  --ring: 190 78% 46%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(20, 184, 166, 0.14), transparent 34rem),
+    linear-gradient(135deg, hsl(var(--background)), hsl(var(--background)));
+  color: hsl(var(--foreground));
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(20, 184, 166, 0.28);
+}
